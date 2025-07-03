@@ -1,11 +1,9 @@
-# a=input("enter the input :")
-# if a==a[::-1]:
+# a = input("enter the input :")
+# if a == a[::-1]:
 #     print("it is palindrome")
 # else:
 #     print("it is not palidrome")    
     
-    
-
 
 # a = int(input("enter the number :"))
 # b = a

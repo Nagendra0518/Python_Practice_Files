@@ -4,10 +4,10 @@
 
 #--1 to 11 numbers--
 
-# x = 1
-# while x < 11:
-#     print(x,end = " ")
-#     x += 1 
+# x = 1                    #Intialization
+# while x < 11:            #condition checking
+#     print(x,end = " ")   #statement Execution
+#     x += 1               #Increment/Decrement
 
 # reverse order
 
@@ -34,8 +34,8 @@
 
 # x = 99
 # while x > 0:
-#     print(x,end = " ") 
-#     x = x - 2  
+#     print(x,end = " ")
+#     x = x - 2
 
 #  sum of 1 to 10 numbers
 
@@ -49,10 +49,13 @@
 # In list print 1 to 10 numbers
     
 # x = [1,2,3,4,5,6,7,8,9,3,4,5,6,7,77,88,55,4]
+# lst= []
 # y = 0
 # while y < 10:
 #     print(x[y],end = " ")
+#     lst += [x[y]]
 #     y = y + 1
+# print(lst)
 
 # alternate elements in the list
 
@@ -81,6 +84,7 @@
 # all elements in reverse order
  
 # x = [1,2,3,4,5,6,7,8,9,3,4,5,6,7,77,88,55]
+# # print(x[::-1])
 # y = 16
 # while y > -1: 
 #    print(x[y],end = " ") 
@@ -97,6 +101,7 @@
 # alternate elements in reverse order in list
    
 # x = [1,2,3,4,5,6,7,8,9,3,4,5,6,7,77,88,55]
+# # print(x[-1::-2])
 # lt = []
 # y = 16
 # while y > -1: 
@@ -218,11 +223,14 @@
 #  odd index odd numbers  
     
 # x = [1,2,3,5,4,3,7,8,9,7,7,6,55,8]
-# i = 1
-# while i < len(x):
-#     if x[i] % 2 != 0:
-#         print(x[i],end = " ")
-#     i += 2
+# y = 1
+# #l = []
+# while y < len(x):
+#     if x[y] % 2 != 0:
+#         print(x[y],end=" ")
+#         # l += [x[y]]
+#     y += 2
+# # print(l)
     
 # sum of odd numbers from 1 to 50
 
@@ -410,7 +418,7 @@
 
 # x = [0,1]
 # for i in range(2,10):
-#     x.append(x[-1]+x[-2])
+#     x.append(x[-1] + x[-2])
 # y = sum(x)
 # print(y)
 
@@ -431,6 +439,7 @@
 # for i in range(0,101,2):
 #     print(i,end=" ")
  
+# Sum of alternate elements using for loop
 
 # x = [10, 20, 30, 40, 50]
 # sum = 0

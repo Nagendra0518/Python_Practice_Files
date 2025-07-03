@@ -18,6 +18,23 @@
 #         pass
 #     print(i,end =" ")
 
+# for i in range(5): 
+#     x='* '
+#     x= x*i
+#     print(f'{x:^10}')
+
+# for i in range(5): 
+#     x='* '
+#     x= x*(5-i)
+#     print(f'{x:^10}')
+
+# sum = 0
+# for i in range(1,10):
+#     sum = sum + i
+#     print(sum,end=" ")
+
+#---------Functions-----------
+
 # def read():
 #     print("nagendra")
 # read()
@@ -30,20 +47,6 @@
 # def sum(a,b):
 #     print(a + b)
 # sum(10,11)
-
-# for i in range(5): 
-#     x='* '
-#     x= x*i
-#     print(f'{x:^10}')
-# for i in range(5): 
-#     x='* '
-#     x= x*(5-i)
-#     print(f'{x:^10}')
-
-# sum = 0
-# for i in range(1,10):
-#     sum = sum + i
-#     print(sum,end=" ")
     
     
 # def make_abba(a, b):
@@ -66,28 +69,26 @@
 # make_abba('Yo','Alice')
 # make_abba('What','Up')
 
-#--------------FUNCTIONS-------------
-
 #------------POSITIONAL PARAMETERS-----------
-# def sub(a,b):
-#     print(a + b)
-# sub(a=10,b= 22)
-# sub(b=10,a= 20) 
 
-
-# --------------KEYWORD PARAMETERS----------
 # def sub1(a,b):
-#     print(a + b)
+#     print(a - b)
 # sub1(10,20)
 # sub1(10,23)
         
+# --------------KEYWORD PARAMETERS----------
+
+# def sub(a,b):
+#     print(a - b)
+# sub(a=10,b= 22)
+# sub(b=10,a= 20)
    
 #---------one keyword and one positional------------- 
 
 # def add(age,name):
 #     print(age)
 #     print(name)
-# add(22,"nagendra")
+# add(22,name="nagendra")
 
 #-----------using default parameter--------------
 
@@ -96,6 +97,8 @@
 #     print(age)
 #     print(pancardnum)
 # bio_data("nag",22)
+
+#-----Arbitary Parameter---------
 
 # def fun(name,email,*hobbies):
 #     print(name)
@@ -112,7 +115,7 @@
 #     print(pancard)
 # m1("nag","python","html","sql","css","javascript")
 
-#----------using arbitary keyword parameter-----------
+#----------using of kwargs parameter-----------
 
 # def m1(name,**address):
 #     print(name)
@@ -142,8 +145,20 @@
 
 
 # x= [10,30,40,50,60,66,7,7,6]
-# x.remove(7)
+# x.append(12) adding single element at last
+# x.extend([122,33,4,2]) #adding multiple elements by using list/tuple/dict at last
+# x.insert(1,2) # basesd on index adding element
+# x.remove(10) #removing particular element
+# x.pop(1) #removing based on index
+# x.sort() # sorting asc to desc
+# x.reverse() 
+# a = x.index(66) #to find index num by using particular element
+# print(a)
 # print(x)
+# print(x.count(7)) #counting the elements in list which are present
+# print(x.clear()) #remains empty list
+# b = x.copy() #copies the same data but we can change variable
+# print(b)
 
 # def m1(name,bachname,*student_diseases,**student_marks):
 #     print(name)
@@ -212,26 +227,30 @@
 
 # x= list(range(0,101,2))
 # print(x)
-
+#         # OR
 # x= []
 # for i in range(0,101,2):
-#     x. append(i)
+#     x.append(i)
 # print(x)
 
 # x= []
 # for i in range(0,10,2):
-#     x. append(i)
+#     x.append(i)
 #     print(x)
 
 # x = [i**2 for i in range(0,101,2)]
 # print(x)
 
-# x = [i**2 for i in range(1,9)]
+# x = [i**2 for i in range(1,10)]
 # print(x)
 
+#double the values
+
 # x = [10,20,30,40,50,60]
-# y = [x[i]*2 for i in range(6)]
+# y = [x[i]*2 for i in range(len(x))]
 # print(y)
+
+#odd index numbers 
 
 # x = [10,20,30,40,50,60]
 # y = [x[i] for i in range(6) if i % 2 == 1]
@@ -254,6 +273,13 @@
 # alternate_index_even_numbers = [l[i] for i in range(0,len(l),2) if l[i] % 2 ==0]
 # print(alternate_index_even_numbers)
 
+# l1 = []
+# a= 0
+# while a < len(l):
+#     if l[a] % 2 == 0:
+#         l1 += [l[a]]
+#     a += 2
+# print(l1)
 
 # -------------INTERVIEW QUESTION-------------
 
@@ -272,28 +298,29 @@
 # x = [i + 5 for i in range(10)]
 # print(x) 
 
-# x = [10,20,30,40,50,60,2,31,3,435]
+# x = [10,20,30,40,50,60,2,31,3,43]
 # num = [i for i in x if i % 2 == 0 and i > 0]
 # print(num) 
 
-
+# x = [10,20,30,40,50,60,2,31,3,43]
 # for i in x:
 #     if i % 2 == 0:
 #         print(i * 2,end= " ")
 #     else:
-#         print(i- 2,end = " ")
+#         print(i - 1,end = " ")
 
 
 # num = [i * 2 if i % 2 == 0 else i - 2 for i in x ]
 # print(num)
 
-# a = 2
-# b = 1
-# while b<=3:
-    # a= a + 1            # it is itterating infinity numbers
-#     print(a,end=" ")
 
-    
+# b = 1
+# while b <= 3:
+#     print(b,end=" ")
+#     b = b + 1           
+
+
+
 # i = 1
 # while i < 9:
 #     if i not in (2,4,6,8):
@@ -315,10 +342,10 @@
 # b = [4,5,6] 
 # print(a + b)
 
-# a = 0 
-# for i in range(1,9):
-#     a = a + i
-#     print(i,end= ", ")
+# # a = 0 
+# # for i in range(1,9):
+# #     a = a + i
+# #     print(i,end= ", ")
 # print(a)
 
 # vowel = ['a','e','i','o','u']
@@ -327,28 +354,21 @@
 # for i in string:           # to count the vowels in string
 #     if i in vowel:
 #         count+=1
-# print(count)
+# print(count) 
 
 
 # def alpha(n):
 #     for i in range(1,n+1):
 #         for j in range(i,n+1):
 #             print(chr(ord('A') -1+j),end=" ")
-#             print()
+#         print()
 # alpha(5)
 
 # a = [1,2,3]
 # b = [4,5,6] 
 # list = [a,b]
+# print(list)
 # print(list[1][2])
-
-
-# a = 1
-# for i in range(2,6):
-#     for j in range(2,6):
-#         if i % j == 0:
-#             a= a + i
-# print(a)
 
 # a = [0,1,2,31]
 # l = a[1::-1]
@@ -451,6 +471,16 @@
 #     m2()
 # m1()
 
+# ----Local,Enclosing,Global,Built-in(LEGB)---
+# x = "global"
+# def outer():
+#     x = "enclosing"
+#     def inner():
+#         x= "local"
+#         print(x)
+#     inner()
+# outer()
+
 
 #==========OOPS===========
 
@@ -464,8 +494,8 @@
 # s1.read()
 
 # def fun(x,y):
-#     print('x=',x)
-#     print('y=',y)
+#     print('x =',x)
+#     print('y =',y)
 #     print(x+y)
 # fun(10,20)
 
@@ -473,16 +503,16 @@
 
 # class Doctor:
 #     def fun(self,x,y):
-#         print('x=',x)
-#         print('y=',y)
-# d1=Doctor()
+#         print('x =',x)
+#         print('y =',y)
+# d1 = Doctor()
 # d1.fun(10,'nagendra') 
 
-# class nag():
+# class Nag:
 #     a=30
 #     def output(self):
 #         print(self.a)
-# b=nag()
+# b = Nag()
 # b.output()
 
 
@@ -497,7 +527,7 @@
 # class child(parent):
 #     def outputc(self):
 #         print('iam a child')
-# c=child()
+# c = child()
 # c.outputa()
 # c.outputb()      
 # c.outputc()
@@ -680,7 +710,7 @@
 # d1.m1("suresh","ent doctor")
 # d2=Doctor("nag")
 # d2.m1("ramesh","dentist")
-
+ 
 
 # class Calculator:
 #     def __init__(self,x,y):
@@ -700,7 +730,7 @@
 #     def m1(self):
 #         print(self.name,self.age)
 # s=School()
-# s.name = "palle"
+# s.name = "palla"
 # s.age = 22
 # s.m1()
 
@@ -983,6 +1013,19 @@
 # b1.m1(10)
 # b1.m1(12)
 
+# class A:
+#     def m1(self,name,age):
+#         print(name)
+#         print(age)
+# class B(A):
+#     def m1(self,x,y):
+#         print(x)
+#         print(y)
+# a= B() 
+# a.m1(10,11)
+# a.m1("nagendra",22)
+
+
 #-----------------POLYMORPHISM--------------------
 
 # x = 10
@@ -1209,7 +1252,7 @@
 
 #------------------------USING SUM----------------------------
 
-# from functools import reduce
+from functools import reduce
 
 
 # x1 = [10,20,30,40,50,-60,-40] 

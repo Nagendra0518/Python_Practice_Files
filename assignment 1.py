@@ -54,7 +54,7 @@
 # print(stm[-28:20])
 # print(stm[-37:13])
 # print(stm[-40:4])
-# print(stm[-43:1])
+# print(stm[-42:1])
 
 # assign 3
 
@@ -182,3 +182,9 @@
 # print(x)
 # print(x[-1]//2)
 
+# s1 = ["apple","banana"]
+# s2 = ["apple","banana"]
+# print(id(s1))
+# print(id(s2))
+# print(s1==s2)
+# print(s1 is s2)

@@ -13,6 +13,8 @@
 #         a = a ^ b  
 #         b = carry << 1  
 #     return a
+# print(add(10,52))
+
 
 # # Example usage
 # num1 = 7
@@ -24,8 +26,8 @@
 # def ad(a,b):
 #     while b:
 #         carry = a & b
-#         a = a^b
-#         b= carry<<1
+#         a = a ^ b
+#         b= carry << 1
 #     return a
 # print(ad(1,1))
 

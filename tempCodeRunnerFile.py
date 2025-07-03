@@ -1,6 +1,7 @@
-2,3,5,-4,4,-4]
-y = 0 
-while y < len(x):
-    if x[y] >= 0:
-        print(x[y],end=" ")
-    y += 1
+nter the character:")
+count = 0
+vowels = "aeiouAEIOU"
+for i in ch: 
+    if i in vowels:
+        count += 1 
+print(count)
