@@ -212,3 +212,22 @@
 #         print("it is a prime number")
 #     else:
 #         print("not a prime number")
+
+
+# a = [1,2,3,4,5,6,7,8,9,10]
+# b=[]
+# c=[]
+# for i in a:
+#     if i % 2 == 0:
+#         b.append(i)
+#     else:
+#         c.append(i)
+# print(b)   
+# print(c)
+
+# a = [1,2,3,4,5,6,7,8,9,10]
+# b= 0
+# while b < len(a):
+#     if a[b] % 2 == 0:
+#         print(a[b], end=" ")
+#     b += 1

@@ -16,10 +16,10 @@
 # print(add(10,52))
 
 
-# # Example usage
+# Example usage
 # num1 = 7
 # num2 = 5
-# print("Sum:", add(num1, num2))
+# print("Sum:",(num1, num2))
 
 
 
